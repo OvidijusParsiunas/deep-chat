@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkwebsite)?globalThis.webpackChunkwebsite:globalThis.webpackChunkwebsite=[]).push([[6731],{72041(e,s,a){a.r(s),a.d(s,{default:()=>i});a(96540);var l=a(74848);function i(){return(0,l.jsx)("img",{id:"small-screen-deep-chat-logo",src:"img/deep-chat-small-screen-logo.svg"})}}}]);

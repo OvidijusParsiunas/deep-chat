@@ -1,0 +1,1 @@
+"use strict";(Array.isArray(globalThis.webpackChunkwebsite)?globalThis.webpackChunkwebsite:globalThis.webpackChunkwebsite=[]).push([[5571],{52429(e,i,r){r.r(i),r.d(i,{default:()=>a});r(96540);var s=r(74848);function a({code:e}){return(0,s.jsx)("pre",{id:"service-code",children:e})}}}]);
