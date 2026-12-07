@@ -44,7 +44,7 @@
     "component"
   ],
   "devDependencies": {
-    "@babel/cli": "^7.24.0",
+    "@babel/cli": "^8.1.5",
     "@babel/core": "^7.24.0",
     "@babel/preset-env": "^7.24.0",
     "@custom-elements-manifest/analyzer": "^0.9.3",
