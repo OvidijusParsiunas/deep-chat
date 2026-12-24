@@ -10,7 +10,7 @@
   "dependencies": {
     "deep-chat-react": "2.5.1",
     "eventsource-parser": "^1.1.2",
-    "next": "^14.2.14",
+    "next": "^15.5.29",
     "react": "^18",
     "react-dom": "^18"
   },
