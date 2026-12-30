@@ -76,7 +76,27 @@ When using [App Router](https://nextjs.org/docs/app) - make sure to set `"use cl
 
 ## Nuxt
 
-Make sure to import `deep-chat` dynamically using `await import` along with the `process.client` check. <br />
+Make sure to import `deep-chat` only in the browser. The live example below uses dynamic `await import` with a client check. <br />
+
+Alternatively, register a client-only Nuxt plugin:
+
+```ts title="plugins/deepchat.client.ts"
+import 'deep-chat';
+
+export default defineNuxtPlugin(() => {});
+```
+
+Then tell Vue that `deep-chat` is a custom element:
+
+```ts title="nuxt.config.ts"
+export default defineNuxtConfig({
+  vue: {
+    compilerOptions: {
+      isCustomElement: (tag) => tag === 'deep-chat',
+    },
+  },
+});
+```
 
 [Click for Live Example](https://stackblitz.com/edit/nuxt-starter-vwz6pg?file=app.vue) <br />
 
