@@ -17,6 +17,7 @@ import {Gemini} from './gemini';
 import {OpenAI} from './openAI';
 import {Claude} from './claude';
 import {Ollama} from './ollama';
+import {Voight} from './voight';
 import {Azure} from './azure';
 import {Groq} from './groq';
 import {Kimi} from './kimi';
@@ -49,4 +50,5 @@ export interface DirectConnection {
   dify?: Dify & APIKey;
   liteLLM?: LiteLLM & APIKey;
   requesty?: Requesty & APIKey;
+  voight?: Voight & APIKey;
 }
