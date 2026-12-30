@@ -53,6 +53,7 @@ import {KimiIO} from './kimi/kimiIO';
 import {DeepChat} from '../deepChat';
 import {XChatIO} from './x/xChatIO';
 import {LiteLLMIO} from './liteLLM/liteLLMIO';
+import {VoightIO} from './voight/voightIO';
 import {DifyIO} from './dify/difyIO';
 
 // exercise caution when defining default returns for directConnection as their configs can be undefined
@@ -168,6 +169,9 @@ export class ServiceIOFactory {
       }
       if (directConnection.requesty) {
         return new RequestyIO(deepChat);
+      }
+      if (directConnection.voight) {
+        return new VoightIO(deepChat);
       }
       if (directConnection.kimi) {
         return new KimiIO(deepChat);
